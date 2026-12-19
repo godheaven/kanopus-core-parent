@@ -22,7 +22,7 @@
 		<!-- proguard-maven-plugin 2.7.0 pins an older proguard-core that breaks proguard-base 7.10 -->
 		<proguard-core.version>9.4.0</proguard-core.version>
 		<spring.boot.version>4.2.0</spring.boot.version>
-		<springdoc-openapi-starter-webmvc-ui.version>3.2.1</springdoc-openapi-starter-webmvc-ui.version>
+		<springdoc-openapi-starter-webmvc-ui.version>3.3.0</springdoc-openapi-starter-webmvc-ui.version>
 
 		<!-- BOM kanopus versions -->
 		<klib-common.version>4.20.0</klib-common.version>
